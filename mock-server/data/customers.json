@@ -1,0 +1,222 @@
+[
+  {
+    "customer_id": "0",
+    "first_name": "Christopher",
+    "last_name": "Holloway",
+    "email": "david25@example.com",
+    "phone": "484-500-7562",
+    "address": "0542 Harris Passage\nGibsonville, CA 84161",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  },
+  {
+    "customer_id": "1",
+    "first_name": "Jeanette",
+    "last_name": "Owens",
+    "email": "wigginserik@example.org",
+    "phone": "(496)702-2017",
+    "address": "582 Jones Port Apt. 987\nPort Courtney, NV 30501",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  },
+  {
+    "customer_id": "2",
+    "first_name": "Cameron",
+    "last_name": "Torres",
+    "email": "jeremy71@example.org",
+    "phone": "206.908.3520x6539",
+    "address": "56491 Miller Groves\nLisafurt, HI 47844",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  },
+  {
+    "customer_id": "3",
+    "first_name": "Sean",
+    "last_name": "Dominguez",
+    "email": "adam00@example.net",
+    "phone": "489-665-4865x9225",
+    "address": "072 Porter Landing Apt. 708\nSullivanport, MN 79331",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  },
+  {
+    "customer_id": "4",
+    "first_name": "Anthony",
+    "last_name": "Thompson",
+    "email": "robertsanchez@example.org",
+    "phone": "554.925.5793x6482",
+    "address": "9519 Delacruz Ford Suite 759\nWest Carol, VI 83071",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  },
+  {
+    "customer_id": "5",
+    "first_name": "Maria",
+    "last_name": "Weaver",
+    "email": "vfranklin@example.net",
+    "phone": "(838)327-2460",
+    "address": "1519 Rose Spurs Apt. 045\nPort Clayton, MS 84990",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  },
+  {
+    "customer_id": "6",
+    "first_name": "Andrew",
+    "last_name": "Dawson",
+    "email": "danielswanson@example.net",
+    "phone": "(654)999-6960",
+    "address": "PSC 5043, Box 9319\nAPO AP 73366",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  },
+  {
+    "customer_id": "7",
+    "first_name": "Jessica",
+    "last_name": "Bush",
+    "email": "millerjason@example.org",
+    "phone": "+1-693-375-0278x67874",
+    "address": "55692 Elizabeth Locks Apt. 918\nDaveside, KS 98983",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  },
+  {
+    "customer_id": "8",
+    "first_name": "Cynthia",
+    "last_name": "Henderson",
+    "email": "stephensmith@example.net",
+    "phone": "594.681.0830x721",
+    "address": "PSC 8713, Box 3860\nAPO AE 17471",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  },
+  {
+    "customer_id": "9",
+    "first_name": "Terri",
+    "last_name": "Williams",
+    "email": "heatheratkins@example.com",
+    "phone": "550.372.9191x807",
+    "address": "7772 Austin Locks\nWest Justin, DC 90158",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  },
+  {
+    "customer_id": "10",
+    "first_name": "Benjamin",
+    "last_name": "David",
+    "email": "samuelfrost@example.com",
+    "phone": "(959)511-5478",
+    "address": "370 Stevens Springs Suite 224\nBethanymouth, SC 51999",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  },
+  {
+    "customer_id": "11",
+    "first_name": "Paige",
+    "last_name": "Baldwin",
+    "email": "rroman@example.net",
+    "phone": "983-373-6446x1576",
+    "address": "150 Kathryn Plain\nRoseton, NH 46220",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  },
+  {
+    "customer_id": "12",
+    "first_name": "Paul",
+    "last_name": "Ramirez",
+    "email": "daniel35@example.net",
+    "phone": "001-305-608-7367x9670",
+    "address": "65699 Davis Flat\nMathewton, MP 71271",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  },
+  {
+    "customer_id": "13",
+    "first_name": "Mark",
+    "last_name": "Humphrey",
+    "email": "qwheeler@example.net",
+    "phone": "656.675.9036",
+    "address": "7179 Krause Club\nBaileyshire, HI 74737",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  },
+  {
+    "customer_id": "14",
+    "first_name": "Ariel",
+    "last_name": "Diaz",
+    "email": "raycindy@example.org",
+    "phone": "(995)478-4150",
+    "address": "143 Davis Keys\nIanfort, WY 28264",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  },
+  {
+    "customer_id": "15",
+    "first_name": "Alexandria",
+    "last_name": "Smith",
+    "email": "thomas26@example.com",
+    "phone": "741-448-0528",
+    "address": "993 Christopher Turnpike\nMontgomeryburgh, NJ 91554",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  },
+  {
+    "customer_id": "16",
+    "first_name": "Elizabeth",
+    "last_name": "Moran",
+    "email": "ecompton@example.net",
+    "phone": "604.731.5336",
+    "address": "708 Valentine Springs\nNew Jeffrey, IA 87762",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  },
+  {
+    "customer_id": "17",
+    "first_name": "Samuel",
+    "last_name": "Nicholson",
+    "email": "mannkaren@example.net",
+    "phone": "972-756-2217x16393",
+    "address": "48306 Dorothy Glen Apt. 799\nWest Jasonview, OH 36529",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  },
+  {
+    "customer_id": "18",
+    "first_name": "Amy",
+    "last_name": "Klein",
+    "email": "teresaday@example.net",
+    "phone": "810-764-2689",
+    "address": "56874 Bryan Turnpike\nSamanthafurt, CA 31603",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  },
+  {
+    "customer_id": "19",
+    "first_name": "John",
+    "last_name": "Davis",
+    "email": "patrick57@example.net",
+    "phone": "389.261.4415",
+    "address": "649 Cheyenne Park\nAlyssaton, AR 48252",
+    "date_of_birth": "1995-01-01",
+    "account_balance": 1000.5,
+    "created_at": "2024-01-01T00:00:00"
+  }
+]
